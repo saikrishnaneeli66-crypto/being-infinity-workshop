@@ -3,6 +3,7 @@ h1{
 }
 body{
     background-color: rgb(236, 244, 246);
+    margin: 0px;
 }
 .card {
     border-style: solid;
@@ -16,7 +17,7 @@ body{
     margin:70px;
     margin-left: auto;
     margin-right: auto; 
-    margin-top: auto;
+    margin-top: 70px;
     margin-bottom: auto;
 
 } 
@@ -33,5 +34,21 @@ body{
 .card button:hover{
     cursor: pointer;
     background-color: blue;
+    color:white;
+}
+.navbar {
+    border:2px solid black;
+    text-align: center;
+    padding:15px;
+    background-color: white(236, 244, 246);
+
+}
+.navbar a{
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+}
+.navbar a:hover{
+    background-color: burlywood;
     color:white;
 }
